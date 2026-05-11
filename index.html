@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Regional Issues — Waterloo Region Policy Brief | Harshita Singh</title>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --blue: #004F9F;
+  --blue-dark: #003d7a;
+  --blue-hover: #0063c6;
+  --gold: #F5C400;
+  --gold-dark: #d4a900;
+  --text: #2b2b2b;
+  --text-muted: #555;
+  --text-light: #777;
+  --link: #004F9F;
+  --border: #dce3ec;
+  --bg: #f4f6f9;
+  --surface: #fff;
+  --teal: #007B6E;
+  --teal-light: #e0f4f2;
+  --purple: #4C3E9E;
+  --purple-light: #eeebfb;
+  --amber: #8B4A00;
+  --amber-light: #fdf0e0;
+}
+
+body {
+  font-family: 'Open Sans', Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ── TOP WHITE BAR (logo + search) ── */
+.topbar-white {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  padding: 0 2rem;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo-wrap { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.logo-shield {
+  width: 44px; height: 52px;
+  background: var(--gold);
+  border-radius: 4px 4px 50% 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; position: relative;
+}
+.logo-shield::after {
+  content: '';
+  width: 20px; height: 20px;
+  border: 3px solid var(--blue);
+  border-radius: 50%;
+  display: block;
+}
+.logo-text-main { font-size: 15px; font-weight: 700; color: var(--blue); line-height: 1.15; }
+.logo-text-sub { font-size: 11px; color: var(--text-muted); font-weight: 400; }
+.search-bar {
+  display: flex; align-items: center; gap: 8px;
+}
+.search-input {
+  border: 1px solid #b0bec5; border-radius: 4px;
+  padding: 7px 12px; font-size: 13px;
+  width: 240px; font-family: inherit; color: var(--text);
+  outline: none;
+}
+.search-input:focus { border-color: var(--blue); }
+.search-btn {
+  background: var(--blue); color: #fff; border: none;
+  border-radius: 4px; padding: 7px 14px; font-size: 13px;
+  cursor: pointer; font-family: inherit;
+}
+.search-btn:hover { background: var(--blue-hover); }
+.iwant-btn {
+  background: var(--blue); color: #fff;
+  border: none; border-radius: 4px;
+  padding: 9px 18px; font-size: 13px; font-weight: 600;
+  cursor: pointer; font-family: inherit; white-space: nowrap;
+  margin-left: 10px;
+}
+.iwant-btn:hover { background: var(--blue-hover); }
+
+/* ── BLUE NAV BAR ── */
+.nav-blue {
+  background: var(--blue);
+  padding: 0 2rem;
+  display: flex; align-items: center;
+  height: 44px; gap: 2px;
+}
+.nav-item {
+  color: rgba(255,255,255,.9);
+  font-size: 13px; font-weight: 600;
+  padding: 0 14px; height: 44px;
+  display: flex; align-items: center; gap: 5px;
+  cursor: pointer; border: none; background: transparent;
+  font-family: inherit; text-decoration: none;
+  white-space: nowrap;
+  transition: background .15s;
+}
+.nav-item:hover { background: rgba(255,255,255,.15); }
+.nav-item.active-nav { background: rgba(255,255,255,.2); border-bottom: 3px solid var(--gold); }
+.nav-item svg { width: 10px; height: 10px; fill: rgba(255,255,255,.7); flex-shrink: 0; }
+
+/* ── HERO BANNER ── */
+.hero-banner {
+  background: var(--blue);
+  position: relative; overflow: hidden;
+  height: 220px;
+  display: flex; align-items: flex-end;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, #002A55 0%, #004F9F 45%, #0a6abf 100%);
+  opacity: .97;
+}
+.hero-pattern {
+  position: absolute; inset: 0; opacity: .04;
+  background-image: repeating-linear-gradient(45deg, #fff 0, #fff 1px, transparent 0, transparent 50%);
+  background-size: 20px 20px;
+}
+.hero-content {
+  position: relative; z-index: 2;
+  padding: 1.5rem 2rem 1.75rem;
+  width: 100%;
+}
+.hero-breadcrumb {
+  font-size: 11px; color: rgba(255,255,255,.6);
+  margin-bottom: .5rem; display: flex; align-items: center; gap: 5px;
+}
+.hero-breadcrumb span { color: rgba(255,255,255,.85); }
+.hero-h1 {
+  font-size: 1.75rem; font-weight: 700;
+  color: #fff; line-height: 1.2; margin-bottom: .5rem;
+}
+.hero-sub { font-size: 13px; color: rgba(255,255,255,.75); max-width: 560px; line-height: 1.55; }
+.hero-tag-row { display: flex; gap: 6px; flex-wrap: wrap; margin-top: .75rem; }
+.hero-tag {
+  font-size: 11px; padding: 3px 11px; border-radius: 20px;
+  background: rgba(255,255,255,.13); color: rgba(255,255,255,.9);
+  border: 1px solid rgba(255,255,255,.25);
+}
+.hero-tag.gold { background: var(--gold); color: var(--blue); border-color: var(--gold); font-weight: 600; }
+
+/* ── PAGE LAYOUT ── */
+.page-wrap { display: flex; gap: 0; max-width: 1100px; margin: 0 auto; padding: 1.75rem 1.5rem; }
+.sidebar { width: 230px; flex-shrink: 0; margin-right: 1.75rem; }
+.main-col { flex: 1; min-width: 0; }
+
+/* ── SIDEBAR ── */
+.sidebar-section { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; margin-bottom: 1rem; overflow: hidden; }
+.sidebar-title {
+  background: var(--blue); color: #fff;
+  font-size: 12px; font-weight: 700;
+  padding: 9px 14px; letter-spacing: .02em;
+  text-transform: uppercase;
+}
+.sidebar-link {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 9px 14px; font-size: 13px;
+  color: var(--link); text-decoration: none;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer; transition: background .12s;
+}
+.sidebar-link:last-child { border-bottom: none; }
+.sidebar-link:hover { background: var(--bg); }
+.sidebar-link.active-link { background: #e8f0f9; font-weight: 600; border-left: 3px solid var(--blue); padding-left: 11px; }
+.sidebar-link svg { width: 8px; height: 8px; fill: #aaa; flex-shrink: 0; }
+
+.sidebar-card { background: var(--blue); border-radius: 4px; padding: 14px; margin-bottom: 1rem; }
+.sc-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: rgba(255,255,255,.65); margin-bottom: 6px; }
+.sc-name { font-size: 15px; font-weight: 700; color: #fff; margin-bottom: 4px; }
+.sc-role { font-size: 11px; color: rgba(255,255,255,.7); margin-bottom: 10px; line-height: 1.4; }
+.sc-btn {
+  display: block; width: 100%;
+  background: var(--gold); color: var(--blue);
+  border: none; border-radius: 4px;
+  padding: 8px 0; font-size: 12px; font-weight: 700;
+  cursor: pointer; font-family: inherit; text-align: center;
+  text-decoration: none; transition: background .15s;
+}
+.sc-btn:hover { background: var(--gold-dark); }
+
+/* ── ISSUE CARDS ── */
+.issue-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  margin-bottom: 1.1rem;
+  overflow: hidden;
+}
+
+.issue-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: .9rem 1.25rem; cursor: pointer;
+  border-left: 4px solid transparent;
+  transition: background .12s, border-color .12s;
+}
+.issue-header:hover { background: #f8fafc; }
+.issue-header.open { border-left-color: var(--blue); background: #f0f5fb; }
+
+.ih-left { display: flex; align-items: center; gap: 12px; }
+.issue-icon {
+  width: 38px; height: 38px; border-radius: 4px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px; flex-shrink: 0;
+}
+.ic-blue { background: #dceafa; }
+.ic-teal { background: var(--teal-light); }
+.ic-purple { background: var(--purple-light); }
+.ic-amber { background: var(--amber-light); }
+
+.issue-title { font-size: 14px; font-weight: 700; color: var(--blue); margin-bottom: 2px; }
+.issue-meta { font-size: 11px; color: var(--text-light); }
+
+.expand-btn {
+  background: var(--blue); color: #fff;
+  font-size: 11px; font-weight: 600;
+  padding: 5px 13px; border-radius: 3px;
+  border: none; cursor: pointer; font-family: inherit;
+  white-space: nowrap; flex-shrink: 0;
+  display: flex; align-items: center; gap: 5px;
+  transition: background .12s;
+}
+.expand-btn:hover { background: var(--blue-hover); }
+.expand-btn.open { background: #555; }
+
+.issue-body { display: none; border-top: 1px solid var(--border); }
+.issue-body.open { display: block; }
+
+/* municipality strip */
+.muni-strip {
+  background: #f0f5fb; padding: 6px 1.25rem;
+  border-bottom: 1px solid var(--border);
+  display: flex; gap: 6px; flex-wrap: wrap; align-items: center;
+}
+.muni-strip-label { font-size: 10px; font-weight: 700; color: var(--text-light); text-transform: uppercase; letter-spacing: .06em; margin-right: 4px; }
+.muni-tag {
+  font-size: 10px; padding: 2px 9px; border-radius: 20px;
+  border: 1px solid #b9cfe8; background: #fff; color: var(--blue);
+}
+.muni-tag.primary { background: var(--blue); color: #fff; border-color: var(--blue); font-weight: 600; }
+
+.issue-content { padding: 1.1rem 1.25rem; }
+
+/* stats */
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(115px, 1fr)); gap: 8px; margin-bottom: 1rem; }
+.stat-box { background: var(--bg); border: 1px solid var(--border); border-radius: 4px; padding: 10px 12px; border-top: 3px solid var(--blue); }
+.stat-num { font-size: 22px; font-weight: 700; color: var(--blue); margin-bottom: 2px; line-height: 1.1; }
+.stat-lbl { font-size: 10.5px; color: var(--text-muted); line-height: 1.4; }
+
+/* data points */
+.dp-list { margin-bottom: 1rem; }
+.dp-item {
+  display: flex; gap: 10px; align-items: flex-start;
+  padding: 6px 0; border-bottom: 1px solid var(--border);
+  font-size: 12.5px; color: var(--text-muted); line-height: 1.55;
+}
+.dp-item:last-child { border-bottom: none; }
+.dp-bullet {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--blue); flex-shrink: 0; margin-top: 5px;
+}
+
+/* angles */
+.angles-hd {
+  font-size: 11px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .07em;
+  color: var(--blue); margin: 1rem 0 .6rem;
+  padding-bottom: 5px; border-bottom: 2px solid var(--gold);
+  display: inline-block;
+}
+.angle-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-bottom: .75rem; }
+.angle-card {
+  border: 1px solid var(--border); border-radius: 4px;
+  padding: 9px 12px; cursor: pointer;
+  transition: all .12s; background: var(--surface);
+}
+.angle-card:hover { border-color: var(--blue); background: #f0f5fb; }
+.angle-card.selected { border-color: var(--blue); border-width: 2px; background: #e8f0f9; }
+.angle-num-pill {
+  display: inline-block; background: var(--blue); color: #fff;
+  font-size: 10px; font-weight: 700; border-radius: 20px;
+  padding: 1px 8px; margin-bottom: 5px;
+}
+.angle-title { font-size: 12px; font-weight: 700; color: var(--blue); margin-bottom: 3px; line-height: 1.35; }
+.angle-desc { font-size: 11px; color: var(--text-muted); line-height: 1.5; }
+
+/* pitch box */
+.pitch-box {
+  background: #e8f0f9; border-left: 4px solid var(--blue);
+  border-radius: 0 4px 4px 0;
+  padding: 10px 14px; display: none; margin-bottom: 1rem;
+}
+.pitch-box.show { display: block; }
+.pitch-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--blue); margin-bottom: 5px; }
+.pitch-text { font-size: 12.5px; color: #002A55; font-style: italic; line-height: 1.65; }
+
+/* sources */
+.sources-row { padding-top: .6rem; border-top: 1px solid var(--border); }
+.src-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--text-light); margin-bottom: 5px; }
+.src-links { display: flex; gap: 6px; flex-wrap: wrap; }
+.src-chip {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: 10.5px; color: var(--link);
+  background: #fff; border: 1px solid #b9cfe8;
+  border-radius: 3px; padding: 3px 9px;
+  text-decoration: none; transition: all .12s;
+}
+.src-chip:hover { background: var(--blue); color: #fff; border-color: var(--blue); }
+
+/* section divider */
+.section-div { border: none; border-top: 1px solid var(--border); margin: .9rem 0; }
+
+/* ── FOOTER ── */
+.site-footer {
+  background: var(--blue); color: rgba(255,255,255,.75);
+  padding: 1.5rem 2rem; margin-top: 2rem;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 12px;
+}
+.footer-left { font-size: 12px; line-height: 1.6; }
+.footer-left strong { color: var(--gold); font-size: 13px; }
+.footer-cta {
+  background: var(--gold); color: var(--blue);
+  border: none; border-radius: 4px;
+  padding: 9px 20px; font-size: 13px; font-weight: 700;
+  cursor: pointer; font-family: inherit; transition: background .15s;
+  text-decoration: none; display: inline-block;
+}
+.footer-cta:hover { background: var(--gold-dark); }
+
+/* notice strip */
+.notice-strip {
+  background: var(--gold); padding: 8px 2rem;
+  font-size: 12px; color: var(--blue); font-weight: 600;
+  display: flex; align-items: center; gap: 8px;
+}
+
+@media(max-width: 700px) {
+  .page-wrap { flex-direction: column; padding: 1rem; }
+  .sidebar { width: 100%; margin-right: 0; }
+  .angle-grid { grid-template-columns: 1fr; }
+  .topbar-white { flex-wrap: wrap; height: auto; padding: .75rem 1rem; gap: 8px; }
+  .search-bar { width: 100%; }
+  .search-input { flex: 1; width: auto; }
+}
+</style>
+</head>
+<body>
+
+<!-- WHITE TOP BAR -->
+<header class="topbar-white">
+  <a class="logo-wrap" href="https://www.regionofwaterloo.ca" target="_blank">
+    <div class="logo-shield"></div>
+    <div>
+      <div class="logo-text-main">Region of Waterloo</div>
+      <div class="logo-text-sub">Policy Research Brief</div>
+    </div>
+  </a>
+  <div class="search-bar">
+    <input class="search-input" type="text" placeholder="What are you looking for?" readonly>
+    <button class="search-btn">🔍</button>
+    <button class="iwant-btn">I Want To...</button>
+  </div>
+</header>
+
+<!-- BLUE NAV -->
+<nav class="nav-blue">
+  <a class="nav-item" href="#">Living Here
+    <svg viewBox="0 0 10 6"><path d="M0 0l5 6 5-6z"/></svg>
+  </a>
+  <a class="nav-item" href="#">Exploring the Region
+    <svg viewBox="0 0 10 6"><path d="M0 0l5 6 5-6z"/></svg>
+  </a>
+  <a class="nav-item" href="#">Doing Business
+    <svg viewBox="0 0 10 6"><path d="M0 0l5 6 5-6z"/></svg>
+  </a>
+  <a class="nav-item" href="#">Health and Wellness
+    <svg viewBox="0 0 10 6"><path d="M0 0l5 6 5-6z"/></svg>
+  </a>
+  <a class="nav-item active-nav" href="#">Regional Government
+    <svg viewBox="0 0 10 6"><path d="M0 0l5 6 5-6z"/></svg>
+  </a>
+</nav>
+
+<!-- GOLD NOTICE -->
+<div class="notice-strip">
+  📋 Campaign Policy Brief &nbsp;·&nbsp; Prepared by Harshita Singh for the Colleen James Campaign &nbsp;·&nbsp; May 2025
+</div>
+
+<!-- HERO -->
+<div class="hero-banner">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-content">
+    <div class="hero-breadcrumb">
+      Home &nbsp;›&nbsp; Regional Government &nbsp;›&nbsp; <span>Regional Issues Research Brief</span>
+    </div>
+    <div class="hero-h1">Regional Issues — Waterloo Region</div>
+    <div class="hero-sub">Data-driven policy research across the four issues shaping our community: housing, transit, tech, and newcomer integration.</div>
+    <div class="hero-tag-row">
+      <span class="hero-tag gold">Prepared by Harshita Singh</span>
+      <span class="hero-tag">Housing Affordability</span>
+      <span class="hero-tag">ION LRT & Transit</span>
+      <span class="hero-tag">Tech Sector</span>
+      <span class="hero-tag">Newcomer Integration</span>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE BODY -->
+<div class="page-wrap">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="sidebar-card">
+      <div class="sc-label">Prepared by</div>
+      <div class="sc-name">Harshita Singh</div>
+      <div class="sc-role">Tech &amp; Policy Professional<br>Region of Waterloo · May 2025</div>
+      <a class="sc-btn" href="mailto:?subject=Waterloo Region Policy Brief — Harshita Singh">Contact ↗</a>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-title">Issues in this brief</div>
+      <a class="sidebar-link active-link" onclick="openSection('h')">
+        🏠 Housing Affordability
+        <svg viewBox="0 0 8 8"><path d="M2 0l4 4-4 4"/></svg>
+      </a>
+      <a class="sidebar-link" onclick="openSection('t')">
+        🚊 Transit &amp; ION LRT
+        <svg viewBox="0 0 8 8"><path d="M2 0l4 4-4 4"/></svg>
+      </a>
+      <a class="sidebar-link" onclick="openSection('b')">
+        💻 Tech Sector &amp; Innovation
+        <svg viewBox="0 0 8 8"><path d="M2 0l4 4-4 4"/></svg>
+      </a>
+      <a class="sidebar-link" onclick="openSection('n')">
+        🌍 Newcomer Integration
+        <svg viewBox="0 0 8 8"><path d="M2 0l4 4-4 4"/></svg>
+      </a>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-title">Municipalities covered</div>
+      <a class="sidebar-link" href="https://www.kitchener.ca" target="_blank">City of Kitchener <svg viewBox="0 0 8 8"><path d="M2 0l4 4-4 4"/></svg></a>
+      <a class="sidebar-link" href="https://waterloo.ca" target="_blank">City of Waterloo <svg viewBox="0 0 8 8"><path d="M2 0l4 4-4 4"/></svg></a>
+      <a class="sidebar-link" href="https://cambridge.ca" target="_blank">City of Cambridge <svg viewBox="0 0 8 8"><path d="M2 0l4 4-4 4"/></svg></a>
+      <a class="sidebar-link" href="#">Township of Woolwich <svg viewBox="0 0 8 8"><path d="M2 0l4 4-4 4"/></svg></a>
+      <a class="sidebar-link" href="#">Township of Wilmot <svg viewBox="0 0 8 8"><path d="M2 0l4 4-4 4"/></svg></a>
+      <a class="sidebar-link" href="#">Township of Wellesley <svg viewBox="0 0 8 8"><path d="M2 0l4 4-4 4"/></svg></a>
+      <a class="sidebar-link" href="#">Township of North Dumfries <svg viewBox="0 0 8 8"><path d="M2 0l4 4-4 4"/></svg></a>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-title">Official resources</div>
+      <a class="sidebar-link" href="https://www.regionofwaterloo.ca" target="_blank">Region of Waterloo ↗</a>
+      <a class="sidebar-link" href="https://wrar.ca" target="_blank">WRAR Housing Data ↗</a>
+      <a class="sidebar-link" href="https://www.grt.ca" target="_blank">Grand River Transit ↗</a>
+      <a class="sidebar-link" href="https://www.waterlooedc.ca" target="_blank">Waterloo EDC ↗</a>
+      <a class="sidebar-link" href="https://www.immigrationwaterlooregion.ca" target="_blank">Immigration Partnership ↗</a>
+    </div>
+
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-col">
+
+    <!-- HOUSING -->
+    <div class="issue-card" id="card-h">
+      <div class="issue-header open" id="hdr-h" onclick="toggleIssue('h')">
+        <div class="ih-left">
+          <div class="issue-icon ic-blue">🏠</div>
+          <div>
+            <div class="issue-title">Housing Affordability</div>
+            <div class="issue-meta">Kitchener · Cambridge · all municipalities · 2024–2025 data</div>
+          </div>
+        </div>
+        <button class="expand-btn open" id="btn-h">Hide ▲</button>
+      </div>
+      <div class="issue-body open" id="body-h">
+        <div class="muni-strip">
+          <span class="muni-strip-label">Municipalities:</span>
+          <span class="muni-tag primary">Kitchener</span>
+          <span class="muni-tag">Waterloo</span>
+          <span class="muni-tag">Cambridge</span>
+          <span class="muni-tag">Wilmot</span>
+          <span class="muni-tag">Woolwich</span>
+          <span class="muni-tag">All 7 municipalities</span>
+        </div>
+        <div class="issue-content">
+          <div class="stat-grid">
+            <div class="stat-box"><div class="stat-num">$717K</div><div class="stat-lbl">Avg. home price Dec 2025 (all types)</div></div>
+            <div class="stat-box"><div class="stat-num">−5.9%</div><div class="stat-lbl">Year-over-year price drop vs Dec 2024</div></div>
+            <div class="stat-box"><div class="stat-num">3,500</div><div class="stat-lbl">Affordable units target by 2029 (Region plan)</div></div>
+            <div class="stat-box"><div class="stat-num">−8.8%</div><div class="stat-lbl">Total homes sold in 2025 vs 2024</div></div>
+          </div>
+          <div class="dp-list">
+            <div class="dp-item"><div class="dp-bullet"></div>Detached home average was $839,394 in Dec 2025 — a 6% year-over-year drop, but still far beyond reach for most first-time buyers on median regional incomes.</div>
+            <div class="dp-item"><div class="dp-bullet"></div>Condo apartments dropped 22.9% year-over-year to $366,784 — oversupply risk in that segment while family-sized units remain scarce across all municipalities.</div>
+            <div class="dp-item"><div class="dp-bullet"></div>The Region exceeded its "Building Better Futures" 2,500-unit goal early. New target: 3,500 affordable homes by 2029, with 60% for very-low-to-low income households.</div>
+            <div class="dp-item"><div class="dp-bullet"></div>HST removal announced on new homes under $1M for first-time buyers — but the exemption excludes upsizers, downsizers, and landlords adding rental supply.</div>
+            <div class="dp-item"><div class="dp-bullet"></div>Inventory up 68% year-over-year — more buyer choice, but the structural affordability gap persists for working families and newcomers across Waterloo Region.</div>
+          </div>
+
+          <div class="angles-hd">Campaign Angles &amp; Policy Recommendations</div>
+          <div class="angle-grid">
+            <div class="angle-card" onclick="pickAngle('h',0,this)">
+              <div class="angle-num-pill">1</div>
+              <div class="angle-title">Expand HST exemption to all buyers</div>
+              <div class="angle-desc">Push to extend HST relief to upsizers, downsizers, and landlords adding rental units — unlocking the full housing supply chain, not just first-time buyers.</div>
+            </div>
+            <div class="angle-card" onclick="pickAngle('h',1,this)">
+              <div class="angle-num-pill">2</div>
+              <div class="angle-title">Fast-track permits on Region-owned land</div>
+              <div class="angle-desc">Reduce the 18–24 month permit wait by combining zoning, variance, and site plan into one submission. Region-owned parcels are the fastest path to new affordable units.</div>
+            </div>
+            <div class="angle-card" onclick="pickAngle('h',2,this)">
+              <div class="angle-num-pill">3</div>
+              <div class="angle-title">Renter protection & supplement expansion</div>
+              <div class="angle-desc">40%+ of newcomers report rent is insufficient for their family. Scale up rent supplement programs and add eviction prevention supports alongside ownership policy.</div>
+            </div>
+            <div class="angle-card" onclick="pickAngle('h',3,this)">
+              <div class="angle-num-pill">4</div>
+              <div class="angle-title">Missing middle housing strategy</div>
+              <div class="angle-desc">Champion duplexes, triplexes, and laneway housing to fill the $500K–$700K gap across Kitchener and Cambridge without requiring new high-rise approvals.</div>
+            </div>
+            <div class="angle-card" onclick="pickAngle('h',4,this)">
+              <div class="angle-num-pill">5</div>
+              <div class="angle-title">Purpose-built housing near ION stations</div>
+              <div class="angle-desc">With 109,000+ students and a growing newcomer population, create a dedicated fund for purpose-built affordable housing along the ION transit corridor.</div>
+            </div>
+          </div>
+          <div class="pitch-box" id="pitch-h">
+            <div class="pitch-label">Harshita's pitch line for this angle:</div>
+            <div class="pitch-text" id="pt-h"></div>
+          </div>
+
+          <hr class="section-div">
+          <div class="sources-row">
+            <div class="src-label">Sources &amp; further reading</div>
+            <div class="src-links">
+              <a class="src-chip" href="https://wrar.ca/waterloo-region-housing-market-ends-2025-with-rising-inventory-and-declining-sales/" target="_blank">WRAR Dec 2025 ↗</a>
+              <a class="src-chip" href="https://blog.remax.ca/kitchener-waterloo-housing-market-outlook/" target="_blank">REMAX KW 2026 ↗</a>
+              <a class="src-chip" href="https://www.regionofwaterloo.ca/en/living-here/affordable-housing-plan.aspx" target="_blank">Region Affordable Housing Plan ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TRANSIT -->
+    <div class="issue-card" id="card-t">
+      <div class="issue-header" id="hdr-t" onclick="toggleIssue('t')">
+        <div class="ih-left">
+          <div class="issue-icon ic-teal">🚊</div>
+          <div>
+            <div class="issue-title">Transit &amp; ION LRT</div>
+            <div class="issue-meta">Kitchener · Waterloo · Cambridge Stage 2 approved Nov 2025</div>
+          </div>
+        </div>
+        <button class="expand-btn" id="btn-t">View ▾</button>
+      </div>
+      <div class="issue-body" id="body-t">
+        <div class="muni-strip">
+          <span class="muni-strip-label">Municipalities:</span>
+          <span class="muni-tag primary">Kitchener</span>
+          <span class="muni-tag primary">Waterloo</span>
+          <span class="muni-tag">Cambridge (Stage 2)</span>
+          <span class="muni-tag">Rural townships</span>
+        </div>
+        <div class="issue-content">
+          <div class="stat-grid">
+            <div class="stat-box"><div class="stat-num">22.1M</div><div class="stat-lbl">GRT riders in 2025 (−16% from 2024)</div></div>
+            <div class="stat-box"><div class="stat-num">$5B</div><div class="stat-lbl">Development along ION corridor since 2019</div></div>
+            <div class="stat-box"><div class="stat-num">78%</div><div class="stat-lbl">Residents backed Cambridge LRT extension (2025 survey)</div></div>
+            <div class="stat-box"><div class="stat-num">17 km</div><div class="stat-lbl">Stage 2: Fairway → Cambridge downtown</div></div>
+          </div>
+          <div class="dp-list">
+            <div class="dp-item"><div class="dp-bullet"></div>November 2025: Region of Waterloo council approved the LRT extension to downtown Cambridge over BRT — trains every 7 minutes, 29-minute journey from Fairway.</div>
+            <div class="dp-item"><div class="dp-bullet"></div>GRT ridership dropped 4.1M in 2025, driven primarily by the federal international student cap, not service quality. ION on-time performance actually improved to 95.3%.</div>
+            <div class="dp-item"><div class="dp-bullet"></div>ION LRT has catalysed 18,961 residential units in the Central Transit Corridor since 2011; 91% of new construction in the corridor is high-density.</div>
+            <div class="dp-item"><div class="dp-bullet"></div>Councillor Colleen James quoted in CBC News (March 2024): "We're seeing people becoming more dependent on transit and recognizing that it's a reliable service."</div>
+            <div class="dp-item"><div class="dp-bullet"></div>MobilityPLUS (accessible transit) saw 16% ridership growth in 2025 — the highest growth rate of any GRT service — signalling significant unmet demand.</div>
+          </div>
+
+          <div class="angles-hd">Campaign Angles &amp; Policy Recommendations</div>
+          <div class="angle-grid">
+            <div class="angle-card" onclick="pickAngle('t',0,this)">
+              <div class="angle-num-pill">1</div>
+              <div class="angle-title">Secure Stage 2 federal & provincial funding</div>
+              <div class="angle-desc">Stage 2 funding is unconfirmed. With 78% public support, champion the funding ask to Queen's Park and Ottawa as a top-line campaign commitment.</div>
+            </div>
+            <div class="angle-card" onclick="pickAngle('t',1,this)">
+              <div class="angle-num-pill">2</div>
+              <div class="angle-title">Fix transit deserts in rural townships</div>
+              <div class="angle-desc">Woolwich, Wilmot, and North Dumfries have minimal coverage. Expand BusPLUS demand-responsive routes to connect rural residents without car-dependence.</div>
+            </div>
+            <div class="angle-card" onclick="pickAngle('t',2,this)">
+              <div class="angle-num-pill">3</div>
+              <div class="angle-title">Free transit for low-income residents</div>
+              <div class="angle-desc">17% of recent immigrants live below poverty. A means-tested transit pass addresses mobility equity while recovering ridership lost to the student cap.</div>
+            </div>
+            <div class="angle-card" onclick="pickAngle('t',3,this)">
+              <div class="angle-num-pill">4</div>
+              <div class="angle-title">Pre-emptive TOD zoning — Stage 2 stations</div>
+              <div class="angle-desc">Zone around future Cambridge stations now before land values spike. The ION corridor proves this works: 91% high-density construction along Stage 1.</div>
+            </div>
+            <div class="angle-card" onclick="pickAngle('t',4,this)">
+              <div class="angle-num-pill">5</div>
+              <div class="angle-title">Accessible transit investment — MobilityPLUS</div>
+              <div class="angle-desc">MobilityPLUS grew 16% in 2025. Invest in accessible stop upgrades, real-time tracking, and expanded capacity to meet rapidly growing demand.</div>
+            </div>
+          </div>
+          <div class="pitch-box" id="pitch-t">
+            <div class="pitch-label">Harshita's pitch line for this angle:</div>
+            <div class="pitch-text" id="pt-t"></div>
+          </div>
+
+          <hr class="section-div">
+          <div class="sources-row">
+            <div class="src-label">Sources &amp; further reading</div>
+            <div class="src-links">
+              <a class="src-chip" href="https://www.cbc.ca/news/canada/kitchener-waterloo/cap-on-international-students-to-blame-for-decrease-in-ridership-says-grand-river-transit-9.7077410" target="_blank">CBC — GRT Ridership 2025 ↗</a>
+              <a class="src-chip" href="https://en.wikipedia.org/wiki/Ion_rapid_transit" target="_blank">ION LRT Wikipedia ↗</a>
+              <a class="src-chip" href="https://www.regionofwaterloo.ca/en/regional-government/resources/LandUse_BuildingActivity/Monitoring_Change_in_the_CTC_2024_Report.pdf" target="_blank">CTC Monitoring 2024 ↗</a>
+              <a class="src-chip" href="https://www.cbc.ca/news/canada/kitchener-waterloo/waterloo-region-grand-river-transit-ridership-increase-1.7132171" target="_blank">CBC — Colleen James on GRT ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TECH -->
+    <div class="issue-card" id="card-b">
+      <div class="issue-header" id="hdr-b" onclick="toggleIssue('b')">
+        <div class="ih-left">
+          <div class="issue-icon ic-purple">💻</div>
+          <div>
+            <div class="issue-title">Tech Sector &amp; Innovation</div>
+            <div class="issue-meta">Waterloo · Kitchener · Toronto-Waterloo Corridor · CBRE 2025</div>
+          </div>
+        </div>
+        <button class="expand-btn" id="btn-b">View ▾</button>
+      </div>
+      <div class="issue-body" id="body-b">
+        <div class="muni-strip">
+          <span class="muni-strip-label">Focus areas:</span>
+          <span class="muni-tag primary">Waterloo</span>
+          <span class="muni-tag primary">Kitchener</span>
+          <span class="muni-tag">Cambridge</span>
+          <span class="muni-tag">#1 Small Tech Market, N. America</span>
+        </div>
+        <div class="issue-content">
+          <div class="stat-grid">
+            <div class="stat-box"><div class="stat-num">#1</div><div class="stat-lbl">Small tech talent market, North America — 4 consecutive years (CBRE)</div></div>
+            <div class="stat-box"><div class="stat-num">58%</div><div class="stat-lbl">Tech job growth over 5 years — 2nd highest in Canada</div></div>
+            <div class="stat-box"><div class="stat-num">Top 7</div><div class="stat-lbl">CBRE global tech market ranking 2025 (up 11 spots)</div></div>
+            <div class="stat-box"><div class="stat-num">9,100</div><div class="stat-lbl">Net new tech workers added in the region over 5 years</div></div>
+          </div>
+          <div class="dp-list">
+            <div class="dp-item"><div class="dp-bullet"></div>Tech talent comprises more than 10% of total employment in Waterloo Region — the same concentration as Ottawa and Toronto, 4th highest in North America (CBRE 2025).</div>
+            <div class="dp-item"><div class="dp-bullet"></div>University of Waterloo, Wilfrid Laurier, and Conestoga College enrol 109,000+ students — feeding one of the world's largest co-op pipelines into the local tech ecosystem.</div>
+            <div class="dp-item"><div class="dp-bullet"></div>Canada added 66,600 tech jobs in 2024 at 5.9% growth — far outpacing the US at 1.1%. AI-skilled workers grew 50%+ year-over-year (CBRE Scoring Tech Talent 2025).</div>
+            <div class="dp-item"><div class="dp-bullet"></div>Risk: Some major tech employers are reducing local footprints. Workers are migrating to Toronto or US markets for cost-of-living and opportunity reasons.</div>
+            <div class="dp-item"><div class="dp-bullet"></div>Waterloo Region has no local AI governance framework despite being Canada's leading AI talent hub — a significant policy gap in public services and procurement.</div>
+          </div>
+
+          <div class="angles-hd">Campaign Angles &amp; Policy Recommendations</div>
+          <div class="angle-grid">
+            <div class="angle-card" onclick="pickAngle('b',0,this)">
+              <div class="angle-num-pill">1</div>
+              <div class="angle-title">Establish a regional AI governance framework</div>
+              <div class="angle-desc">No local AI policy exists despite 50%+ AI talent growth. A municipal AI task force shapes ethical use in public services, hiring, and procurement.</div>
+            </div>
+            <div class="angle-card" onclick="pickAngle('b',1,this)">
+              <div class="angle-num-pill">2</div>
+              <div class="angle-title">Connect affordability policy to talent retention</div>
+              <div class="angle-desc">Every tech worker leaving for Toronto is a tax base walking out. Link housing and transit policy directly to economic competitiveness in campaign messaging.</div>
+            </div>
+            <div class="angle-card" onclick="pickAngle('b',2,this)">
+              <div class="angle-num-pill">3</div>
+              <div class="angle-title">Startup &amp; scale-up incentive program</div>
+              <div class="angle-desc">As big tech reduces footprints, seed companies fill the gap organically. Accelerate with tax breaks, co-working access, and R&D grants for local founders.</div>
+            </div>
+            <div class="angle-card" onclick="pickAngle('b',3,this)">
+              <div class="angle-num-pill">4</div>
+              <div class="angle-title">Newcomer-to-tech co-op bridge program</div>
+              <div class="angle-desc">65% of recent immigrants hold credentials but face employment barriers. A targeted co-op bridge matches newcomers with local tech employers.</div>
+            </div>
+            <div class="angle-card" onclick="pickAngle('b',4,this)">
+              <div class="angle-num-pill">5</div>
+              <div class="angle-title">Digital infrastructure in Cambridge &amp; townships</div>
+              <div class="angle-desc">Tech growth clusters in KW. Push broadband expansion and innovation hubs in Cambridge and rural areas to balance regional economic development.</div>
+            </div>
+          </div>
+          <div class="pitch-box" id="pitch-b">
+            <div class="pitch-label">Harshita's pitch line for this angle:</div>
+            <div class="pitch-text" id="pt-b"></div>
+          </div>
+
+          <hr class="section-div">
+          <div class="sources-row">
+            <div class="src-label">Sources &amp; further reading</div>
+            <div class="src-links">
+              <a class="src-chip" href="https://www.cbre.com/insights/books/scoring-tech-talent-2025" target="_blank">CBRE Scoring Tech Talent 2025 ↗</a>
+              <a class="src-chip" href="https://www.waterlooedc.ca/blog/cbre-scoring-tech-talent-2024" target="_blank">Waterloo EDC Analysis ↗</a>
+              <a class="src-chip" href="https://renx.ca/canadian-markets-shine-cbre-2025-scoring-tech-talent-rankings" target="_blank">RENX — Waterloo Top 7 ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- NEWCOMERS -->
+    <div class="issue-card" id="card-n">
+      <div class="issue-header" id="hdr-n" onclick="toggleIssue('n')">
+        <div class="ih-left">
+          <div class="issue-icon ic-amber">🌍</div>
+          <div>
+            <div class="issue-title">Newcomer &amp; Immigrant Integration</div>
+            <div class="issue-meta">Kitchener · all municipalities · 1 in 4 residents · 2024–2025 data</div>
+          </div>
+        </div>
+        <button class="expand-btn" id="btn-n">View ▾</button>
+      </div>
+      <div class="issue-body" id="body-n">
+        <div class="muni-strip">
+          <span class="muni-strip-label">Focus areas:</span>
+          <span class="muni-tag primary">Kitchener (29.7%)</span>
+          <span class="muni-tag">Waterloo</span>
+          <span class="muni-tag">Cambridge</span>
+          <span class="muni-tag">25.4% of region are immigrants</span>
+        </div>
+        <div class="issue-content">
+          <div class="stat-grid">
+            <div class="stat-box"><div class="stat-num">25.4%</div><div class="stat-lbl">Share of Waterloo Region residents who are immigrants (2021 Census)</div></div>
+            <div class="stat-box"><div class="stat-num">17%</div><div class="stat-lbl">Recent immigrants below poverty line (vs 6% Canadian-born)</div></div>
+            <div class="stat-box"><div class="stat-num">65%</div><div class="stat-lbl">Recent immigrants hold post-secondary credentials</div></div>
+            <div class="stat-box"><div class="stat-num">24%</div><div class="stat-lbl">Immigrants experienced workplace discrimination (2023 survey)</div></div>
+          </div>
+          <div class="dp-list">
+            <div class="dp-item"><div class="dp-bullet"></div>Between 2016 and 2021, 27,835 people settled directly in Waterloo Region after immigrating to Canada. Immigration is now the primary driver of the region's population growth toward 1 million residents by 2050.</div>
+            <div class="dp-item"><div class="dp-bullet"></div>Temporary study and work permits nearly doubled 2018–2022 (17,630 → 36,840). This growth is now under pressure from the federal international student enrolment cap.</div>
+            <div class="dp-item"><div class="dp-bullet"></div>Only 33% of immigrant survey respondents say their income is enough for themselves and their family. Credential recognition delays and employment barriers are the primary drivers.</div>
+            <div class="dp-item"><div class="dp-bullet"></div>Top source countries 2016–2021: India (6,580), Syria (2,500), Eritrea (2,215), China (1,440), Philippines (1,015) — Kitchener has the largest immigrant population at 29.7% (75,450 people).</div>
+            <div class="dp-item"><div class="dp-bullet"></div>Five new organizations secured federal immigration settlement funding for 2025–2030 in Waterloo Region, building on the existing settlement infrastructure.</div>
+          </div>
+
+          <div class="angles-hd">Campaign Angles &amp; Policy Recommendations</div>
+          <div class="angle-grid">
+            <div class="angle-card" onclick="pickAngle('n',0,this)">
+              <div class="angle-num-pill">1</div>
+              <div class="angle-title">Fast-track foreign credential recognition</div>
+              <div class="angle-desc">65% of newcomers have degrees but face years of recognition delays. Champion a provincial accelerator with employer partnerships and subsidized bridging courses.</div>
+            </div>
+            <div class="angle-card" onclick="pickAngle('n',1,this)">
+              <div class="angle-num-pill">2</div>
+              <div class="angle-title">Workplace anti-discrimination enforcement</div>
+              <div class="angle-desc">24% faced discrimination at work. Advocate for employer accountability, anonymous reporting tools, and HR audit requirements for public contractors.</div>
+            </div>
+            <div class="angle-card" onclick="pickAngle('n',2,this)">
+              <div class="angle-num-pill">3</div>
+              <div class="angle-title">Newcomer housing navigation service</div>
+              <div class="angle-desc">Fund a multilingual housing navigator program through existing settlement orgs — rent supplement access, landlord matching, and tenant rights in newcomers' home language.</div>
+            </div>
+            <div class="angle-card" onclick="pickAngle('n',3,this)">
+              <div class="angle-num-pill">4</div>
+              <div class="angle-title">Multilingual civic engagement &amp; ballot access</div>
+              <div class="angle-desc">1 in 4 residents is an immigrant. Champion multilingual ballots, translated policy materials, and proactive outreach as a democratic equity issue.</div>
+            </div>
+            <div class="angle-card" onclick="pickAngle('n',4,this)">
+              <div class="angle-num-pill">5</div>
+              <div class="angle-title">Newcomer entrepreneur &amp; small business fund</div>
+              <div class="angle-desc">Only 4% of immigrants are business owners — far below potential given education levels. Create a newcomer grant and mentorship program tied to regional economic development.</div>
+            </div>
+          </div>
+          <div class="pitch-box" id="pitch-n">
+            <div class="pitch-label">Harshita's pitch line for this angle:</div>
+            <div class="pitch-text" id="pt-n"></div>
+          </div>
+
+          <hr class="section-div">
+          <div class="sources-row">
+            <div class="src-label">Sources &amp; further reading</div>
+            <div class="src-links">
+              <a class="src-chip" href="https://www.regionofwaterloo.ca/Modules/News/index.aspx?newsId=b8d39e48-bca0-4d50-a695-0211add6f034" target="_blank">Region Immigration Profile 2024 ↗</a>
+              <a class="src-chip" href="https://www.immigrationwaterlooregion.ca/en/resources/Documents/137388-Immigration-Partnership-Annual-Report-2025_access.pdf" target="_blank">Immigration Partnership 2025 ↗</a>
+              <a class="src-chip" href="https://www.immigrationwaterlooregion.ca/en/resources/Surveys/DOCS_ADMIN-4897786-v2-Immigrants__Employment_in_Waterloo_Region_snapshot_2025.pdf" target="_blank">Immigrants &amp; Employment 2025 ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-left">
+    <p>Prepared by <strong>Harshita Singh</strong> · Tech &amp; Policy Professional · Region of Waterloo · May 2025</p>
+    <p>All data sourced from publicly available 2024–2025 reports. Prepared for the Colleen James campaign conversation at Women Campaign School.</p>
+  </div>
+  <a class="footer-cta" href="mailto:?subject=Waterloo Region Policy Brief — Harshita Singh&body=Please find the attached policy research brief prepared by Harshita Singh.">Share via Email ↗</a>
+</footer>
+
+<script>
+const pitches = {
+  h: [
+    "The HST cut helps first-time buyers — but it leaves out the downsizer freeing space for someone else, the landlord adding a rental unit, the move-up buyer. I can build the full data case for extending it to all buyer types.",
+    "The Region owns land sitting idle right now. I can map those parcels, model the approval timelines, and show exactly where fast-tracking permits could add hundreds of units in under 18 months — at near-zero new cost.",
+    "We focus on homeownership, but 40% of newcomers say rent is not enough for their family. I can quantify the rental gap and model what a supplement expansion would cost against the downstream social services savings.",
+    "The supply gap is not just towers versus detached — it is the missing middle. I can pull zoning data across Kitchener and Cambridge and show where gentle density adds thousands of units without a single high-rise approval.",
+    "With 109,000 students and 27,000+ newcomers arriving in 5 years, the demand is visible in the data. I can build a targeted needs brief making the case for a dedicated purpose-built fund near ION stations."
+  ],
+  t: [
+    "78% of residents want the Cambridge LRT and Stage 2 has no confirmed funding. I can model the economic case — development uplift, ridership projections, job creation — to strengthen the ask to Ottawa and Queen's Park.",
+    "Woolwich and Wilmot residents cannot access opportunity without a car. I can map the transit service gaps and model a demand-responsive pilot that scales without requiring new fixed infrastructure investment.",
+    "A subsidized transit pass for low-income residents costs less than one emergency shelter night. I can build the cost-benefit analysis that makes this both a clear equity investment and a ridership recovery strategy.",
+    "91% of new builds along ION are high-density but future Stage 2 station areas in Cambridge are still low-rise. I can map the zoning and show what pre-emptive rezoning could unlock before land values spike.",
+    "MobilityPLUS grew 16% in 2025 — the fastest of any GRT service. I can build a brief identifying the most under-served stops and what a full accessibility investment would look like and cost."
+  ],
+  b: [
+    "Waterloo is the #1 AI talent market in North America but has zero local AI governance policy. I can draft a framework brief showing what a municipal AI task force would govern and how it differentiates this campaign nationally.",
+    "Every tech worker leaving for Toronto is a tax base and a talent pipeline walking out the door. I can build a retention index connecting housing cost, commute time, and co-op data directly to economic competitiveness policy.",
+    "Big tech is reducing footprints but seed companies are organically filling the gap. I can map the startup ecosystem and draft a local incentive program drawing on what has worked in comparable Canadian markets.",
+    "65% of recent immigrants hold post-secondary credentials but face systemic employment barriers in tech. I can design a co-op bridge pilot — matching newcomers with local employers — with a data-driven proposal attached.",
+    "Cambridge and the townships are being left behind as tech clusters in KW. I can produce a digital infrastructure gap report and a tiered investment plan that spreads innovation beyond the university corridor."
+  ],
+  n: [
+    "A doctor from India waiting 3 years to practice medicine is an economic and human failure. I can build the evidence case for a provincial credential accelerator using Waterloo Region's own employment and immigration data.",
+    "24% of newcomers faced workplace discrimination but almost no employers in the region face consequences. I can draft an accountability framework tied to public procurement contracts as an immediate and practical policy lever.",
+    "Newcomers arrive with no network for housing and no knowledge of their rights. I can design a navigator program using the 5 newly-funded settlement orgs as a backbone — real impact at near-zero new Regional cost.",
+    "In a riding where 1 in 4 residents is an immigrant, multilingual outreach is political math, not optional. I can map the top language communities and build a targeted engagement plan for this campaign.",
+    "Only 4% of immigrants are business owners — far below their potential given education levels. I can benchmark newcomer entrepreneur programs in comparable cities and draft a Waterloo version tied to the Region's economic plan."
+  ]
+};
+
+function toggleIssue(key) {
+  const body = document.getElementById('body-' + key);
+  const hdr = document.getElementById('hdr-' + key);
+  const btn = document.getElementById('btn-' + key);
+  const isOpen = body.classList.contains('open');
+  body.classList.toggle('open', !isOpen);
+  hdr.classList.toggle('open', !isOpen);
+  btn.textContent = isOpen ? 'View ▾' : 'Hide ▲';
+  btn.classList.toggle('open', !isOpen);
+  // update sidebar active link
+  document.querySelectorAll('.sidebar-link').forEach(l => l.classList.remove('active-link'));
+  if (!isOpen) {
+    document.querySelectorAll('.sidebar-link').forEach(l => {
+      if (l.getAttribute('onclick') && l.getAttribute('onclick').includes("'" + key + "'")) {
+        l.classList.add('active-link');
+      }
+    });
+  }
+}
+
+function openSection(key) {
+  const body = document.getElementById('body-' + key);
+  const hdr = document.getElementById('hdr-' + key);
+  const btn = document.getElementById('btn-' + key);
+  body.classList.add('open');
+  hdr.classList.add('open');
+  btn.textContent = 'Hide ▲';
+  btn.classList.add('open');
+  document.getElementById('card-' + key).scrollIntoView({ behavior: 'smooth', block: 'start' });
+  document.querySelectorAll('.sidebar-link').forEach(l => l.classList.remove('active-link'));
+  event.currentTarget.classList.add('active-link');
+}
+
+function pickAngle(key, idx, el) {
+  const pitch = document.getElementById('pitch-' + key);
+  const text = document.getElementById('pt-' + key);
+  const allCards = el.closest('.angle-grid').querySelectorAll('.angle-card');
+  allCards.forEach(c => c.classList.remove('selected'));
+  el.classList.add('selected');
+  text.textContent = '\u201C' + pitches[key][idx] + '\u201D';
+  pitch.classList.add('show');
+}
+</script>
+</body>
+</html>
